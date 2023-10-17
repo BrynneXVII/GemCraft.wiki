@@ -1,4 +1,4 @@
-🟠**Status: Beginning Implementation**🟠
+🟠Status: Beginning Implementation🟠
 
 ***
 
