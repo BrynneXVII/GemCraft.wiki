@@ -3,22 +3,22 @@
 ***
 In GemCraft, magical power is contained inside of gemstones. There are 10 different magical aspects.
 
-# 🔥Ignis &#1F702;
+# 🔥Ignis 🜂
 
 # ⚡Scintilla
 
-#  Petram
+# 🗿 Petram 🜃
 
-#  
+# 🍃 Ventus 🜁
 
-# 💧 Fons
+# 💧 Fons 🜄
 
-# purple
+# purple 🝓
 
-# pink
+# pink 
 
-# black
+# 🌌 Inanis 🝥
 
-# white
+# ⚪ Mundare 🝣
 
-# multi
+# ✨Simul
