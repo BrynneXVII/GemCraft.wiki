@@ -1,24 +1,26 @@
 🟠Status: Beginning Implementation🟠 / 🟧Planning: Concept Determined🟧
 
 ***
-In GemCraft, magical power is contained inside of gemstones. There are 10 different magical aspects.
+# Fundamental Aspects
+In GemCraft, magical power is contained inside of gemstones. There are 6 fundamental aspects.
 
-# 🔥Ignis 🜂
+## Fire (red)
 
-# ⚡Scintilla
+## Air (yellow)
 
-# 🗿 Petram 🜃
+## Earth (green)
 
-# 🍃 Ventus 🜁
+## Water (blue)
 
-# 💧 Fons 🜄
+## Light (white)
 
-# purple 🝓
+## Void (black)
 
-# pink 
 
-# 🌌 Inanis 🝥
+# The Unifying Aspect
 
-# ⚪ Mundare 🝣
+## Aether (pruple)
 
-# ✨Simul
+
+
+
