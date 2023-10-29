@@ -4,19 +4,19 @@
 # Fundamental Aspects
 In GemCraft, magical power is contained inside of gemstones. There are 6 fundamental aspects.
 
-## Fire (red)
+## Vatra (Fire-red)
 Controls:
 * fire (flames, lava)
 * heat (cooking, smelting)
 * power/ferocity (attack power)
 
-## Air (yellow)
+## (Air-yellow)
 Controls:
 * air (wind, bubbles)
 * speed (movement)
 * flight
 
-## Earth (green)
+## Terrali (Earth-green)
 Controls:
 * earth (stones/dirt)
 * toughness (protection)
@@ -28,12 +28,12 @@ Controls:
 * liquids (drinkables?)
 * swimming
 
-## Light (white)
+## Lysra (Light-white)
 Controls:
 * light
 * holy (strong against undead)
 
-## Void (black)
+## Inanir (Void-black)
 Controls:
 * voids (under world, the End void)
 * darkness (dark entities, undead)
