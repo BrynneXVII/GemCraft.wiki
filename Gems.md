@@ -26,8 +26,8 @@ There are three tiers of gems; common, uncommon, and rare. Gems of the same aspe
 * Rare: Sapphire
 
 ## Aether
-* Common: Charoite
-* Uncommon: Amethyst
+* Common: Amethyst
+* Uncommon: Charoite
 * Rare: Tanzanite
 
 ## Inanis
