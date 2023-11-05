@@ -36,11 +36,12 @@ There are three tiers of gems; common, uncommon, and rare. Gems of the same aspe
 * Rare: Onyx
 
 ## Lys
-* Common: Pearl
-* Uncommon: Moonstone
+* Common: Albite
+* Uncommon: Dendritic Opal
 * Rare: Diamond
 
 ## Multicoloured
+Moonstone??? Ametrine??? 
 * Common: Tourmaline
 * Uncommon: Opal
 * Rare: ???
