@@ -35,3 +35,5 @@ To unlock GemCraft's advancement tree, you must first gather a **_raw gem_** of 
 * void wrap around
 * helpful familiars
 * crystal trees
+* biomes for each aspect
+* magical mobs (fae, dragons, unicorns, etc)
