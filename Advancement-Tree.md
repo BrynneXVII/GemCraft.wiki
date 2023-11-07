@@ -7,7 +7,7 @@
 * Most (if not all) things have methods to make them easier, more efficient, automatable, etc so you have to do it the hard way at least once, but then all things will progress and become easier.
 * Clear goals/paths to progression
 
-## What does "complete" look like?
+## What does "complete" look like for the mod?
 1. A final boss to defeat?
 2. A god-tier item (say the philosopher's stone) either to make bosses or building or something way easier. Or not, just to mark you as finished experiencing all of the things.
 
@@ -30,3 +30,8 @@ To unlock GemCraft's advancement tree, you must first gather a **_raw gem_** of 
 5. Brew an elixir
 > * implement herbs
 > * implement elixirs
+
+### Partly Formed Ideas
+* void wrap around
+* helpful familiars
+* crystal trees
