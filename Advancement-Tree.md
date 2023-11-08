@@ -19,8 +19,8 @@ To unlock GemCraft's advancement tree, you must first gather a **_raw gem_** of 
 
 ### First Steps
 1. Gather a raw gem
-> * implement all gem ores
-> * implement all raw gems
+> * implement all gem ores (IN PROG)
+> * implement all raw gems COMPLETE (basics)
 2. Craft a hammer
 > * implement hammer
 3. Crush a gem
