@@ -2,7 +2,7 @@
 
 ***
 # Gem Tiers
-There are three tiers of gems; common, uncommon, and rare. Gems of the same aspect of all three tiers have a chance to drop from the appropriately aspected ore block. The base drop chances are 70% for a common gem, 25% for an uncommon gem, and 5% for a rare gem. The drop chances for rarer gems can be improved through location, potions, enchantments, and the right tools. 
+There are three tiers of gems; common, uncommon, and rare. Gems of the same aspect of all three tiers have a chance to drop from the appropriately aspected ore block. The base drop chances are 80% for a common gem, 18% for an uncommon gem, and 2% for a rare gem. The drop chances for rarer gems can be improved through location, potions, enchantments, and the right tools. 
 
 # Types of Gems by Aspect
 ## Ignis
